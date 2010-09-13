@@ -11,9 +11,9 @@ There are three main routes by which you can bend Sparkle's behavior to your wil
 | <code>SUAllowsAutomaticUpdates</code> | Sparkle presents your users with the option to automatically download any available updates. Set this to NO to remove this option. |
 
 <strong>2. Calls to SUUpdater</strong>
-The SUUpdater object is the main controller for the updating system in your app. There is a singleton instance of this class for each bundle being updated. If you're trying to update the running .app, you can retrieve the appropriate SUUpdater by calling [SUUpdater sharedUpdater]. If you're trying to update some other bundle, you can use [SUUpdater updaterForBundle:(NSBundle *)myBundle].
+The <code>SUUpdater</code> object is the main controller for the updating system in your app. There is a singleton instance of this class for each bundle being updated. If you're trying to update the running .app, you can retrieve the appropriate <code>SUUpdater</code> by calling <code>[SUUpdater sharedUpdater]</code>. If you're trying to update some other bundle, you can use <code>[SUUpdater updaterForBundle:(NSBundle *)myBundle]</code>.
 
-Once you have the SUUpdater instance, there are a few interesting accessors you could use:
+Once you have the <code>SUUpdater</code> instance, there are a few interesting accessors you could use:
 
 - (void)setAutomaticallyChecksForUpdates:(BOOL)automaticallyChecks;
 - (BOOL)automaticallyChecksForUpdates;
@@ -30,7 +30,7 @@ Once you have the SUUpdater instance, there are a few interesting accessors you 
 - (void)setAutomaticallyDownloadsUpdates:(BOOL)automaticallyDownloadsUpdates;
 - (BOOL)automaticallyDownloadsUpdates;
 
-If you want to make sure these settings are changed before the first automatic update check, you should do this in the NSApplication delegate method -applicationWillFinishLaunching:. For a non-app bundle you should then make the changes immediately after you first create the SUUpdater instance in your code.
+If you want to make sure these settings are changed before the first automatic update check, you should do this in the <code>NSApplication</code> delegate method <code>-applicationWillFinishLaunching:</code>. For a non-app bundle you should then make the changes immediately after you first create the <code>SUUpdater</code> instance in your code.
 
 A few more methods of interest:
 
