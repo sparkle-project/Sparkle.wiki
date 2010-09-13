@@ -1,4 +1,5 @@
 h2. BasicSetup
+
 Follow these simple steps, and you'll have your app auto-updating in no time.
 
 h3. 1 Linking the Sparkle Framework
