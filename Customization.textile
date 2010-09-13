@@ -34,6 +34,7 @@ If you want to make sure these settings are changed before the first automatic u
 
 A few more methods of interest:
 
+<pre>
 // This IBAction is meant for a main menu item. Hook up any menu item to this action,
 // and Sparkle will check for updates and report back its findings through UI.
 - (IBAction)checkForUpdates:sender;
@@ -64,10 +65,12 @@ A few more methods of interest:
 
 - (void)setDelegate:(id)delegate; // See below for more information on the delegate.
 - delegate;
+</pre>
 
 <strong>3. SUUpdater delegate methods</strong>
 You can control the SUUpdater's behavior a little more closely by providing it with a delegate. Here are the delegate methods you might implement:
 
+<pre>
 // Use this to override the default behavior for Sparkle prompting the
 // user about automatic update checks. You could use this to make Sparkle
 // prompt for permission on the first launch instead of the second.
@@ -111,6 +114,7 @@ You can control the SUUpdater's behavior a little more closely by providing it w
 // being human-readable variants of the former two.
 - (NSArray *)feedParametersForUpdater:(SUUpdater *)updater
              sendingSystemProfile:(BOOL)sendingProfile;
+</pre>
 
 h3. Other options
 If these methods aren't enough to do what you need, you're going to have to dig into Sparkle's code. You might start by creating a different update driver: check out SUBasicUpdateDriver.h to get an idea.
