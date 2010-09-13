@@ -22,8 +22,7 @@ h3. MakePreferencesUI
 # <strong>Preferences for non-app bundles</strong>
 
 These directions do not work for non-app bundles, as the updater you add to the nib will be the <code>sharedUpdater</code> for the application bundle. To be able to bind to the updater for your bundle, you can add the following accessor to your preferences controller (the owner of the nib):
-<pre><code>
-- (SUUpdater **)updater {
+<pre><code>- (SUUpdater **)updater {
     return [SUUpdater updaterForBundle:[NSBundle bundleForClass:[self class]]];
 }
 </code></pre>
