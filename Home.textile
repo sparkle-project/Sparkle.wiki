@@ -16,7 +16,7 @@ h3. 2. Set up a Sparkle updater object
 * Drag a generic Object (a blue cube) from the Library to your document.
 * Select this object in your document window, and under the Information tab of the inspector, set the class of the object to SUUpdater. This will instantiate your Sparkle updater object.
 * If you'd like, make a "Check for Updates…" menu item in the application menu; set its target to the SUUpdater instance and its action to checkForUpdates:.
-* These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the sharedUpdater, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see Updating a Bundle for alternative instructions.
+* These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the sharedUpdater, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see "Updating a Bundle":Bundles for alternative instructions.
 
 h3. 3. Segue for security concerns
 
