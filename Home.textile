@@ -25,7 +25,7 @@ h3. 3. Segue for security concerns
 * Since Sparkle is downloading executable code to your users' systems, you must be very careful about security.
 * To let Sparkle be sure an update came from you (instead of a malicious attacker), you must do one of two things:
 ** Include a "DSA signature":http://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
-** Deliver your <a style="color:#000000;text-decoration:none;" href="http://www.overheadmovies.com">watch online</a> update and your appcast through SSL.
+** Deliver your <a style="color:#000000;text-decoration:none;" href="http://www.overheadmovies.com">online</a> update and your appcast through SSL.
 * Signing your updates is easy. Start by making yourself a pair of DSA keys; Sparkle includes a tool to help:
 ** (from the Sparkle distribution root):<br />
 <code>ruby "Extras/Signing Tools/generate_keys.rb"</code>
