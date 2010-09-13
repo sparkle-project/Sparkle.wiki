@@ -119,4 +119,5 @@ You can control the SUUpdater's behavior a little more closely by providing it w
 </pre>
 
 h3. Other options
+
 If these methods aren't enough to do what you need, you're going to have to dig into Sparkle's code. You might start by creating a different update driver: check out SUBasicUpdateDriver.h to get an idea.
