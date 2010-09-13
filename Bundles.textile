@@ -15,7 +15,7 @@ h3. Subclassing SUUpdater
 An alternative approach is to use a subclass of SUUpdater whose shared instance is the updater for your bundle. You can then also instantiate this class in a .nib, so you can essentially follow step 2 in "Basic Setup":Home to initialize your updater. Make sure you also read in the header for your SUUpdater subclass in your .nib.
 
 The subclass only needs to implement the following two methods:
-<code>
+<pre>
 + (id)sharedUpdater
 {
     return [self updaterForBundle:[NSBundle bundleForClass:[self class]]];
@@ -25,4 +25,4 @@ The subclass only needs to implement the following two methods:
 {
     return [self initForBundle:[NSBundle bundleForClass:[self class]]];
 }
-</code>
+</pre>
