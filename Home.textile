@@ -2,7 +2,7 @@ h2. BasicSetup
 
 Follow these simple steps, and you'll have your app auto-updating in no time.
 
-h3. 1 Linking the Sparkle Framework
+h3. 1. Linking the Sparkle Framework
 
 * Drag Sparkle.framework into the Linked Frameworks folder of your Xcode project.
 ** Be sure to check the "copy items into the destination group's folder" box in the sheet that appears.
