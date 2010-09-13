@@ -1,6 +1,4 @@
 h2. BasicSetup
-
-(redirected from Main.HomePage)
 Follow these simple steps, and you'll have your app auto-updating in no time.
 
 h3. 1 Linking the Sparkle Framework
@@ -47,8 +45,8 @@ h3. 4. Publish your appcast
 
 h3. 5. Test Sparkle out
 
-* Make sure the version specified for the update in your appcast is greater than the CFBundleVersion of the app you're running.
-* Run your app, then quit: Sparkle doesn't ask the user about updates until the second launch, in order to make your users' first-launch impression cleaner.
+* Make sure the version specified for the update in your appcast is _greater than the CFBundleVersion of the app you're running_.
+* Run your app, then <code>quit:</code> Sparkle doesn't ask the user about updates until the _second_ launch, in order to make your users' first-launch impression cleaner.
 * Run your app again. The update process should proceed as expected.
 
 h3. Next steps
