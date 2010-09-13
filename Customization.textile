@@ -1,14 +1,14 @@
 There are three main routes by which you can bend Sparkle's behavior to your will:
 <strong>1. Info.plist Settings</strong>
 
-|_. Key |_. Value |
-| <code>SUFeedURL</code> | The URL of your appcast.|
-| <code>SUEnableAutomaticChecks</code> | If this is set, Sparkle will use this value to determine whether or not it should check for updates. This can still be overridden by a call to SUUpdater's setAutomaticallyChecksForUpdates:, but the initial prompt for permission to check for updates will be suppressed in favor of this value.<br /><br />Basically, set this to YES to turn on checking for updates without asking your users for permission. |
-| <code>SUEnableSystemProfiling</code> | A boolean determining whether anonymous system profiling is enabled. See System Profiling for more. |
-| <code>SUShowReleaseNotes</code> | A boolean that can be used to hide the release notes display from the update alert. |
-| <code>SUPublicDSAKeyFile</code> | The filename of the public DSA key in your app's Resources folder. |
-| <code>SUScheduledCheckInterval</code> | The number of seconds between updates.<br /><br /><strong>Note:</strong> this has a minimum bound of 1 hour in order to keep you from accidentally DoSing yourself with a dumb update. |
-| <code>SUAllowsAutomaticUpdates</code> | Sparkle presents your users with the option to automatically download any available updates. Set this to NO to remove this option. |
+|_. Key |_. Type |_. Value |
+| <code>SUFeedURL</code> | String | The URL of your appcast.|
+| <code>SUEnableAutomaticChecks</code> | Boolean | If this is set, Sparkle will use this value to determine whether or not it should check for updates. This can still be overridden by a call to SUUpdater's setAutomaticallyChecksForUpdates:, but the initial prompt for permission to check for updates will be suppressed in favor of this value.<br /><br />Basically, set this to YES to turn on checking for updates without asking your users for permission. |
+| <code>SUEnableSystemProfiling</code> | Boolean | Describes whether anonymous system profiling is enabled. See System Profiling for more. |
+| <code>SUShowReleaseNotes</code> | Boolean | Set this flag to hide the release notes display from the update alert. |
+| <code>SUPublicDSAKeyFile</code> | String | The filename of the public DSA key in your app's Resources folder. |
+| <code>SUScheduledCheckInterval</code> | Number | The number of seconds between updates.<br /><br /><strong>Note:</strong> this has a minimum bound of 1 hour in order to keep you from accidentally DoSing yourself with a dumb update. |
+| <code>SUAllowsAutomaticUpdates</code> | Boolean | Sparkle presents your users with the option to automatically download any available updates. Set this to NO to remove this option. |
 
 <strong>2. Calls to SUUpdater</strong>
 The <code>SUUpdater</code> object is the main controller for the updating system in your app. There is a singleton instance of this class for each bundle being updated. If you're trying to update the running .app, you can retrieve the appropriate <code>SUUpdater</code> by calling <code>[SUUpdater sharedUpdater]</code>. If you're trying to update some other bundle, you can use <code>[SUUpdater updaterForBundle:(NSBundle *)myBundle]</code>.
