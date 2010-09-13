@@ -47,31 +47,26 @@ h3. Minimum system version requirements
 If an update to your application raises the required version of Mac OS X, you can only offer that update to qualified users.
 
 Add a sparkle:minimumSystemVersion child to the <item> in question specifying the required system version, such as "10.4.5":
-<pre>
-<code>
-<item>
-    <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
-    <sparkle:minimumSystemVersion>10.5.5</sparkle:minimumSystemVersion>
-    [...]
-</item>
-</code>
-</pre>
+
+<code><item></code>
+<code>    <title>Version 2.0 (2 bugs fixed; 3 new features)</title></code>
+<code>    <sparkle:minimumSystemVersion>10.5.5</sparkle:minimumSystemVersion></code>
+<code></item></code>
 
 h3. Embedded release notes
 
 Instead of linking external release notes using the <sparkle:releaseNotesLink> element, you can also embed the release notes directly in the appcast item, inside a <description> element. If you wrap it in <![CDATA[ ... ]]>, you can use unescaped HTML.
-<pre>
-<code>
-<item>
-    <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
-    <description><![CDATA[
-<h2>New Features</h2>
-[...]
-    ]]></description>
-    [...]
-</item>
-</code>
-</pre>
+
+
+<code><item></code>
+<code>    <title>Version 2.0 (2 bugs fixed; 3 new features)</title></code>
+<code>    <description><![CDATA[</code>
+<code><h2>New Features</h2></code>
+<code>[...]</code>
+<code>    ]]></description></code>
+<code>    [...]</code>
+    
+<code></item></code>
 
 h3. Xcode integration
 
