@@ -39,7 +39,7 @@ h3. 4. Publish your appcast
 * Sparkle uses appcasts to get information about software updates.
 * An appcast is an RSS feed with some extra information for Sparkle's purposes.
 * Make a copy of the sample appcast included in the Extras directory of the Sparkle distribution.
-* Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at "Publishing an Update":http://wiki.github.com/andymatuschak/Sparkle/publishing-an-update.
+* Read the sample appcast <a style="color:#000000;text-decoration:none;" href="http://www.essaywriter.co.uk/">essay writing</a> to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at "Publishing an Update":http://wiki.github.com/andymatuschak/Sparkle/publishing-an-update.
 * Upload your appcast to a webserver.
 * Add a <code>SUFeedURL</code> key to your Info.plist; set its value to the URL of your appcast.
 * Remember that your bundle must have a "properly formatted":http://wiki.github.com/andymatuschak/Sparkle/publishing-an-update <code>CFBundleVersion</code> key in your Info.plist.
