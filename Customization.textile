@@ -15,6 +15,7 @@ The <code>SUUpdater</code> object is the main controller for the updating system
 
 Once you have the <code>SUUpdater</code> instance, there are a few interesting accessors you could use:
 
+<pre>
 - (void)setAutomaticallyChecksForUpdates:(BOOL)automaticallyChecks;
 - (BOOL)automaticallyChecksForUpdates;
 
@@ -29,6 +30,7 @@ Once you have the <code>SUUpdater</code> instance, there are a few interesting a
 
 - (void)setAutomaticallyDownloadsUpdates:(BOOL)automaticallyDownloadsUpdates;
 - (BOOL)automaticallyDownloadsUpdates;
+</pre>
 
 If you want to make sure these settings are changed before the first automatic update check, you should do this in the <code>NSApplication</code> delegate method <code>-applicationWillFinishLaunching:</code>. For a non-app bundle you should then make the changes immediately after you first create the <code>SUUpdater</code> instance in your code.
 
