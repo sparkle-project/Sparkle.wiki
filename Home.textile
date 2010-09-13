@@ -1,3 +1,5 @@
+BasicSetup
+(redirected from Main.HomePage)
 Follow these simple steps, and you'll have your app auto-updating in no time.
 
 h3. 1 Linking the Sparkle Framework
@@ -16,7 +18,7 @@ h3. 2. Set up a Sparkle updater object
 * Drag a generic Object (a blue cube) from the Library to your document.
 * Select this object in your document window, and under the Information tab of the inspector, set the class of the object to SUUpdater. This will instantiate your Sparkle updater object.
 * If you'd like, make a "Check for Updates…" menu item in the application menu; set its target to the SUUpdater instance and its action to checkForUpdates:.
-* These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the sharedUpdater, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see Updating [[Bundles]] for alternative instructions.
+* These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the sharedUpdater, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see Updating a Bundle for alternative instructions.
 
 h3. 3. Segue for security concerns
 
@@ -26,21 +28,21 @@ h3. 3. Segue for security concerns
 ** Deliver your update and your appcast through SSL.
 * Signing your updates is easy. Start by making yourself a pair of DSA keys; Sparkle includes a tool to help:
 ** (from the Sparkle distribution root):<br />
-ruby "Extras/Signing Tools/generate_keys.rb"
+<code>ruby "Extras/Signing Tools/generate_keys.rb"</code>
 ** You can use the keys this tool generates to sign your updates.
-** Back up your private key (dsa_priv.pem) and keep it safe. You don't want anyone else getting it, and if you lose it, you won't be able to issue any new updates.
+** Back up your private key (dsa_priv.pem) and <strong>keep it safe.</strong> You don't want anyone else getting it, and if you lose it, you won't be able to issue any new updates.
 ** Add your public key (dsa_pub.pem) to the Resources folder of your Xcode project.
-** Add a SUPublicDSAKeyFile key to your Info.plist; set its value to your public key's filename—unless you renamed it, this will be dsa_pub.pem.
+** Add a <code>SUPublicDSAKeyFile</code> key to your Info.plist; set its value to your public key's filename—unless you renamed it, this will be dsa_pub.pem.
 
 h3. 4. Publish your appcast
 
 * Sparkle uses appcasts to get information about software updates.
 * An appcast is an RSS feed with some extra information for Sparkle's purposes.
 * Make a copy of the sample appcast included in the Extras directory of the Sparkle distribution.
-* Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at Publishing an Update.
+* Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at "Publishing an Update":publishing-an-update.
 * Upload your appcast to a webserver.
-* Add a SUFeedURL key to your Info.plist; set its value to the URL of your appcast.
-* Remember that your bundle must have a properly formatted CFBundleVersion key in your Info.plist.
+* Add a <code>SUFeedURL</code> key to your Info.plist; set its value to the URL of your appcast.
+* Remember that your bundle must have a properly formatted <code>CFBundleVersion</code> key in your Info.plist.
 
 h3. 5. Test Sparkle out
 
