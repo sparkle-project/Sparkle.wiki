@@ -11,7 +11,7 @@ So you're ready to release a new version of your app. How do you go about doing 
 ** The string outputted is your update's DSA signature; you'll add this as an attribute to your enclosure in the next step.
 
 * <strong>Update your appcast:</strong>
-** You need to create an @<item>@ for your update in your appcast. See the sample appcast for an example.
+** You need to create an @<item>@ for your update in your appcast. See the "sample appcast":http://andymatuschak.org/files/sparkletestcast.xml for an example.
 ** Here's a template you might use:
 <pre> 
 <code>
