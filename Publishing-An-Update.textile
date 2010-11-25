@@ -45,7 +45,7 @@ h3. Minimum system version requirements
 
 If an update to your application raises the required version of Mac OS X, you can only offer that update to qualified users.
 
-Add a sparkle:minimumSystemVersion child to the <item> in question specifying the required system version, such as "10.4.5":
+Add a sparkle:minimumSystemVersion child to the <item> in question specifying the required system version, such as "10.5.5":
 
 <code><item></code>
 <code>    <title>Version 2.0 (2 bugs fixed; 3 new features)</title></code>
