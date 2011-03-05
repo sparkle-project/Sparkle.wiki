@@ -74,3 +74,11 @@ h3. Xcode integration
 h3. Using DMGs
 
 If you're using a DMG, note that sparkle:dsaSignature should be generated from the DMG file, but the length attribute in the enclosure should represent the .app bundle size, not the DMG size.
+
+h3. Alternate download locations for other operating systems
+
+While Sparkle is originally designed for OS X only, it should be possible to allow it to be used on other platforms, e.g. Windows and Linux, just as well, provided someone writes a framework for it.
+
+To keep the appcast file compatible with the standard Sparkle implementation, a new tag has to be used for x-platform support. It is suggested to use the following to specify downloads for non-OSX systems:
+ <pre><code><sparkle:enclosure sparkle:os="os_name" ...></code></pre>
+Replace _os_name_ with either "windows" or "linux", respectively (mind the lower case!). Feel free to add other OS names as needed.
