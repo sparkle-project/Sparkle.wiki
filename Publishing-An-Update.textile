@@ -13,9 +13,7 @@ So you're ready to release a new version of your app. How do you go about doing 
 * <strong>Update your appcast:</strong>
 ** You need to create an @<item>@ for your update in your appcast. See the "sample appcast":http://andymatuschak.org/files/sparkletestcast.xml for an example.
 ** Here's a template you might use:
-<pre> 
-<code>
-<item>
+<pre> <code><item>
     <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
     <sparkle:releaseNotesLink>
         http://you.com/app/2.0.html
@@ -26,9 +24,7 @@ So you're ready to release a new version of your app. How do you go about doing 
                sparkle:dsaSignature="MC0CFBfeCa1JyW30nbkBwainOzrN6EQuAh="
                length="1623481"
                type="application/octet-stream" />
-</item>
-</code>
-</pre>
+</item></code></pre>
 
 * <strong>Test your update</strong>
 ** And you're done!
@@ -47,25 +43,24 @@ If an update to your application raises the required version of Mac OS X, you ca
 
 Add a sparkle:minimumSystemVersion child to the <item> in question specifying the required system version, such as "10.5.5":
 
-<code><item></code>
-<code>    <title>Version 2.0 (2 bugs fixed; 3 new features)</title></code>
-<code>    <sparkle:minimumSystemVersion>10.5.5</sparkle:minimumSystemVersion></code>
-<code></item></code>
+<pre><code><item>
+    <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
+    <sparkle:minimumSystemVersion>10.5.5</sparkle:minimumSystemVersion>
+</item></code></pre>
 
 h3. Embedded release notes
 
 Instead of linking external release notes using the <sparkle:releaseNotesLink> element, you can also embed the release notes directly in the appcast item, inside a <description> element. If you wrap it in <![CDATA[ ... ]]>, you can use unescaped HTML.
 
-
-<code><item></code>
-<code>    <title>Version 2.0 (2 bugs fixed; 3 new features)</title></code>
-<code>    <description><![CDATA[</code>
-<code><h2>New Features</h2></code>
-<code>[...]</code>
-<code>    ]]></description></code>
-<code>    [...]</code>
-    
-<code></item></code>
+<pre><code><item>
+    <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
+    <description><![CDATA[
+        <h2>New Features</h2>
+        ...
+    ]]>
+    </description>
+    ...
+</item></code></pre>
 
 h3. Xcode integration
 
