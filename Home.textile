@@ -2,24 +2,33 @@ h2. Basic Setup
 
 Follow these simple steps, and you'll have your app auto-updating in no time.
 
-(Other languages: "Simplified Chinese":http://ibuick.com/index.php/archives/add-automatic-update-support-over-cocoa-app-via-sparkle-framework)
+These steps apply to Xcode 4. If you're still on Xcode 3, read [[Instructions (Xcode 3)]].
 
-h3. 1. Linking the Sparkle Framework
+h3. 1. Adding the Sparkle framework to your project
 
-* Drag Sparkle.framework into the Linked Frameworks folder of your Xcode project.
+* First, we'll link the Sparkle framework to your target:
+** Drag Sparkle.framework into the Frameworks folder of your Xcode project.
 ** Be sure to check the "copy items into the destination group's folder" box in the sheet that appears.
+** Make sure the box is checked for your app's target in the sheet's Add to targets list.
 ** If your app is garbage collected, use the Sparkle.framework in the "With Garbage Collection" folder of Sparkle's distribution.
-* Create a new Copy Files build phase for your app's target (Project > New Build Phase > New Copy Files Build Phase)
-* Choose "Frameworks" as the destination for your new build phase.
-* Click the disclosure triangle next to your app's target, and drag Sparkle.framework from the Linked Frameworks folder to the Copy Files build phase you just created.
+* Now we'll make sure the framework is copied into your app bundle:
+** Click on your project in the Project Navigator.
+** Click your target in the project editor.
+** Click on the Build Phases tab.
+** Click the Add Build Phase button at the bottom and choose Add Copy Files.
+** Click the disclosure triangle next to the new build phase.
+** Choose Frameworks from the Destination list.
+** Click the plus button at the bottom of the build phase and choose the Sparkle framework.
 
 h3. 2. Set up a Sparkle updater object
 
-* Open up your MainMenu.nib in Interface Builder.
-* Go to File > Read Class Files… and choose all the files inside Sparkle.framework/Headers.
-* Drag a generic Object (a blue cube) from the Library to your document.
-* Select this object in your document window, and under the Information tab of the inspector, set the class of the object to <code>SUUpdater</code>. This will instantiate your Sparkle updater object.
-* If you'd like, make a "Check for Updates…" menu item in the application menu; set its target to the SUUpdater instance and its action to checkForUpdates:.
+* Open up your MainMenu.nib.
+* Choose View -> Utilities -> Object Library…
+* Type "Object" in the search field under the object library (at the bottom of the right sidebar) and double click an Object in the object library list.
+* Click the Object that was just added (in the left sidebar of the document editor)
+* Choose View -> Utilities -> Identity Inspector.
+* Type <code>SUUpdater</code> in the Class box of the Custom Class section in the inspector.
+* If you'd like, make a "Check for Updates…" menu item in the application menu; set its target to the SUUpdater instance and its action to <code>checkForUpdates:</code>.
 * These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the <code>sharedUpdater</code>, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see "Updating a Bundle":http://wiki.github.com/andymatuschak/Sparkle/bundles for alternative instructions.
 
 h3. 3. Segue for security concerns
