@@ -36,6 +36,10 @@ You must also remove the `SUPublicDSAKeyFile` entry in your Info.plist if you've
 * <strong>Test your update</strong>
 ** And you're done!
 
+h3. Delta updates
+
+If your app is large, or if you're updating primarily only a small part of it, you may find ""delta updates":https://github.com/andymatuschak/Sparkle/wiki/Delta-Updates" useful: they allow you users to only download the bits that have changed.
+
 h3. Internal build numbers
 
 If you use internal build numbers for your CFBundleVersion key (like an SVN revision number) and a human-readable CFBundleShortVersionString, you can make Sparkle hide the internal version from your users.
