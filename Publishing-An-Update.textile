@@ -77,10 +77,6 @@ h3. Xcode integration
 
 "Here’s a description":http://www.entropy.ch/blog/Developer/2008/09/22/Sparkle-Appcast-Automation-in-Xcode.html of how to automate the archiving and signing process with a script build phase in Xcode.
 
-h3. Using DMGs
-
-If you're using a DMG, note that sparkle:dsaSignature should be generated from the DMG file, but the length attribute in the enclosure should represent the .app bundle size, not the DMG size.
-
 h3. Alternate download locations for other operating systems
 
 While Sparkle is originally designed for OS X only, it should be possible to allow it to be used on other platforms, e.g. Windows and Linux, just as well, provided someone writes a framework for it.
