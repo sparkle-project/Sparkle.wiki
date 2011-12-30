@@ -8,7 +8,7 @@ So you're ready to release a new version of your app. How do you go about doing 
 
 __Option A. Sign your update__
 ** Sparkle includes a script to help you sign your update. From the Sparkle distribution root:
-** <code>ruby "Extras/Signing Tools/sign_update.rb" path_to_your_update.zip path_to_your_dsa_priv.pem</code>
+** <code>ruby sign_update.rb path_to_your_update.zip path_to_your_dsa_priv.pem</code>
 ** The string outputted is your update's DSA signature; you'll add this as an attribute to your enclosure in the next step. You can remove any newlines in this string.
 
 __Option B. Host your appcast and your download over HTTPS__
