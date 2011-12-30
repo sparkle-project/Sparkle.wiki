@@ -30,7 +30,7 @@ h3. 3. Segue for security concerns
 ** Deliver your update and your appcast through SSL.
 * Signing your updates is easy. Start by making yourself a pair of DSA keys; Sparkle includes a tool to help:
 ** (from the Sparkle distribution root):<br />
-<code>ruby "Extras/Signing Tools/generate_keys.rb"</code>
+<code>ruby generate_keys.rb</code>
 ** You can use the keys this tool generates to sign your updates.
 ** Back up your private key (dsa_priv.pem) and <strong>keep it safe.</strong> You don't want anyone else getting it, and if you lose it, you won't be able to issue any new updates.
 ** Add your public key (dsa_pub.pem) to the Resources folder of your Xcode project.
@@ -40,7 +40,7 @@ h3. 4. Publish your appcast
 
 * Sparkle uses appcasts to get information about software updates.
 * An appcast is an RSS feed with some extra information for Sparkle's purposes.
-* Make a copy of the sample appcast included in the Extras directory of the Sparkle distribution.
+* Make a copy of the sample appcast included in the Sparkle distribution.
 * Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at "Publishing an Update":http://wiki.github.com/andymatuschak/Sparkle/publishing-an-update.
 * Upload your appcast to a webserver.
 * Add a <code>SUFeedURL</code> key to your Info.plist; set its value to the URL of your appcast.
