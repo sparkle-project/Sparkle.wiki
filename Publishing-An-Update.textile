@@ -73,6 +73,16 @@ Instead of linking external release notes using the <sparkle:releaseNotesLink> e
     ...
 </item></code></pre>
 
+h3. Localization
+
+You can provide additional release notes for localization purposes. For instance:
+
+<pre><code><sparkle:releaseNotesLink>http://you.com/app/2.0.html</sparkle:releaseNotesLink>
+<sparkle:releaseNotesLink xml:lang="de">http://you.com/app/2.0_German.html</sparkle:releaseNotesLink></code></pre>
+
+Use the <code>xml:lang</code> attribute with the appropriate two-letter country code for each localization. You can also use this attribute with the <code><description></code> tag.
+
+
 h3. Xcode integration
 
 "Here’s a description":http://www.entropy.ch/blog/Developer/2008/09/22/Sparkle-Appcast-Automation-in-Xcode.html of how to automate the archiving and signing process with a script build phase in Xcode.
