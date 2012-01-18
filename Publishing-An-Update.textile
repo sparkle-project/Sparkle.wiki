@@ -46,7 +46,7 @@ If you use internal build numbers for your CFBundleVersion key (like an SVN revi
 
 Set the sparkle:version attribute on your <enclosure> to the internal version (ie: "248"). Then set a sparkle:shortVersionString attribute on the enclosure to the human readable version (ie: "2.0").
 
-"Remember":http://developer.apple.com/library/mac/#documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html%23//apple_ref/doc/uid/TP40009249-SW1 that the internal version number (CFBundleVersion and sparkle:version) must consist of numbers and periods only. This is expected by Mac OSX, as well as Sparkle.
+"Remember":http://lists.apple.com/archives/carbon-dev/2006/Jun/msg00139.html that the internal version number (CFBundleVersion and sparkle:version) is intended to be machine-readable and is not generally suitable for formatted text.
 
 h3. Minimum system version requirements
 
