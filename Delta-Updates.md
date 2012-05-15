@@ -6,7 +6,7 @@ To generate a `.delta`, you use the `BinaryDelta` tool included with Sparkle lik
 
 	BinaryDelta create path/to/old/MyApp.app path/to/new/MyApp.app output.delta
 
-Presently, you'll have to build Sparkle from source to get the `BinaryDelta` tool. In order to run the tool, you must have Sparkle.framework is present in the same directory. You don't need to distribute the tool with your app.
+Presently, you'll have to build Sparkle from source to get the `BinaryDelta` tool. In order to run the tool, you must have Sparkle.framework present in the same directory. You don't need to distribute the tool with your app.
 
 Then you sign each `.delta` and add an entry to your appcast's `<item>` for each `.delta` you have created:
 
