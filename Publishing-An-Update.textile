@@ -13,7 +13,7 @@ __Option A. Sign your update__
 
 __Option B. Host your appcast and your download over HTTPS__
 
-For this to work, the `SUFeedUrl` entry in your Info.plist must begin with "https". In your appcast's XML, the url in the enclosure tag must also begin with https.
+For this to work, the `SUFeedURL` entry in your Info.plist must begin with "https". In your appcast's XML, the url in the enclosure tag must also begin with https.
 
 You must also remove the `SUPublicDSAKeyFile` entry in your Info.plist if you've added one there already; otherwise signing will still be used.
 
