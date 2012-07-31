@@ -5,7 +5,6 @@ So you're ready to release a new version of your app. How do you go about doing 
 ** Create an Installer .pkg with the same name as your app and put that .pkg in one of the archive formats above.
 
 * <strong>Secure your update</strong>.
-
 ** In order to prevent man-in-the-middle attacks against your users, you must cryptographically sign your updates.
 ** Sparkle includes a script to help you sign your update. From the Sparkle distribution root:
 ** <code>ruby sign_update.rb path_to_your_update.zip path_to_your_dsa_priv.pem</code>
