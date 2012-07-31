@@ -4,18 +4,12 @@ So you're ready to release a new version of your app. How do you go about doing 
 ** Put a copy of your .app (with the same name as the version it's replacing) in a .zip, .dmg, .tar.gz, or .tar.bz2.
 ** Create an Installer .pkg with the same name as your app and put that .pkg in one of the archive formats above.
 
-* <strong>Secure your update</strong>. Either sign it <strong>or</strong> host it over HTTPS.
+* <strong>Secure your update</strong>.
 
-__Option A. Sign your update__
+** In order to prevent man-in-the-middle attacks against your users, you must cryptographically sign your updates.
 ** Sparkle includes a script to help you sign your update. From the Sparkle distribution root:
 ** <code>ruby sign_update.rb path_to_your_update.zip path_to_your_dsa_priv.pem</code>
 ** The string outputted is your update's DSA signature; you'll add this as an attribute to your enclosure in the next step. You can remove any newlines in this string.
-
-__Option B. Host your appcast and your download over HTTPS__
-
-For this to work, the `SUFeedURL` entry in your Info.plist must begin with "https". In your appcast's XML, the url in the enclosure tag must also begin with https.
-
-You must also remove the `SUPublicDSAKeyFile` entry in your Info.plist if you've added one there already; otherwise signing will still be used.
 
 * <strong>Update your appcast:</strong>
 ** You need to create an @<item>@ for your update in your appcast. See the "sample appcast":http://andymatuschak.org/files/sparkletestcast.xml for an example.
