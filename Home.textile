@@ -24,8 +24,8 @@ h3. 2. Set up a Sparkle updater object
 
 * Open up your MainMenu.nib.
 * Choose View -> Utilities -> Object Library…
-* Type "Object" in the search field under the object library (at the bottom of the right sidebar) and double click an Object in the object library list.
-* Click the Object that was just added (in the left sidebar of the document editor)
+* Type "Object" in the search field under the object library (at the bottom of the right sidebar) and drag an Object into the left sidebar of the document editor.
+* Select the Object that was just added.
 * Choose View -> Utilities -> Identity Inspector.
 * Type <code>SUUpdater</code> in the Class box of the Custom Class section in the inspector.
 * If you'd like, make a "Check for Updates…" menu item in the application menu; set its target to the SUUpdater instance and its action to <code>checkForUpdates:</code>.
