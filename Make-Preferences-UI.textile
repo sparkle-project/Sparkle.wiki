@@ -2,7 +2,6 @@ h3. MakePreferencesUI
 
 # <strong>Add the updater to your preferences</strong>
 ** Open up your preferences nib in Interface Builder.
-** Go to File > Read Class Files… and choose all the files inside Sparkle.framework/Headers.
 ** Drag a generic Object (a blue cube) from the Library to your document.
 ** Select this object in your document window, and under the Information tab of the inspector, set the class of the object to <code>SUUpdater</code>. This will instantiate your Sparkle updater object.
 # <strong>Enable automatic checking</strong>
