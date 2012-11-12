@@ -45,12 +45,26 @@ h3. Minimum system version requirements
 
 If an update to your application raises the required version of Mac OS X, you can only offer that update to qualified users.
 
-Add a sparkle:minimumSystemVersion child to the <item> in question specifying the required system version, such as "10.5.5":
+Add a sparkle:minimumSystemVersion child to the &lt;item&gt; in question specifying the required system version, such as "10.5.5":
 
 <pre><code><item>
     <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
     <sparkle:minimumSystemVersion>10.5.5</sparkle:minimumSystemVersion>
 </item></code></pre>
+
+h3. Offering separate Intel and PowerPC downloads
+
+By default, Sparkle does not offer a way to specify that an item is only available for Intel or PPC architectures. But here's a trick that comes close to it:
+
+Use two items for your separate downloads, the first using this extra entry inside &lt;item&gt;:
+
+<pre><code><sparkle:minimumSystemVersion>10.6.0</sparkle:minimumSystemVersion></code></pre>
+
+Make this item provide the Intel-only download, while the second item provides a PPC-only or Universal download.
+
+Sparkle will thus ignore the first item if the OS version is below 10.6. Since OSX for PPC is only available up to 10.5.x, this ensures that any computer running a PPC architecture will only see the second item, making sure that users on PPC Macs will not get the Intel-only version.
+
+The only drawback is that Intel Macs running 10.4 or 10.5 will also be offered the second item. It's up to you if those users would then get a PPC-only version (which would run more slowly in the PPC emulator), or a universal app (which is unnecessarily large for PPC users).
 
 h3. Embedded release notes
 
