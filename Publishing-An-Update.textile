@@ -6,9 +6,11 @@ So you're ready to release a new version of your app. How do you go about doing 
 
 * <strong>Secure your update</strong>.
 ** In order to prevent man-in-the-middle attacks against your users, you must cryptographically sign your updates.
-** Sparkle includes a script to help you sign your update. From the Sparkle distribution root:
-** <code>ruby sign_update.rb path_to_your_update.zip path_to_your_dsa_priv.pem</code>
-** The string outputted is your update's DSA signature; you'll add this as an attribute to your enclosure in the next step. You can remove any newlines in this string.
+** You can do that using Apple's code signing tools, with a Developer ID or with your own certificate. If you're already signing your app, and you're targeting 10.6 or later, you're good to go.
+** If you can't code sign your app, you can make a DSA signature of the archive instead.
+*** Sparkle includes a script to help you sign your update. From the Sparkle distribution root:
+*** <code>ruby sign_update.rb path_to_your_update.zip path_to_your_dsa_priv.pem</code>
+*** The string outputted is your update's DSA signature; you'll add this as an attribute to your enclosure in the next step. You can remove any newlines in this string.
 
 * <strong>Update your appcast:</strong>
 ** You need to create an @<item>@ for your update in your appcast. See the "sample appcast":http://andymatuschak.org/files/sparkletestcast.xml for an example.
@@ -21,7 +23,7 @@ So you're ready to release a new version of your app. How do you go about doing 
     <pubDate>Wed, 09 Jan 2006 19:20:11 +0000</pubDate>
     <enclosure url="http://you.com/app/Your Great App 2.0.zip"
                sparkle:version="2.0"
-               sparkle:dsaSignature="MC0CFBfeCa1JyW30nbkBwainOzrN6EQuAh="
+               sparkle:dsaSignature="MC0CFBfeCa1JyW30nbkBwainOzrN6EQuAh=" <!-- if you're not code signing -->
                length="1623481"
                type="application/octet-stream" />
 </item></code></pre>
