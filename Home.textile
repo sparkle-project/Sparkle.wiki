@@ -35,15 +35,15 @@ h3. 3. Segue for security concerns
 
 * Since Sparkle is downloading executable code to your users' systems, you must be very careful about security.
 * To let Sparkle be sure an update came from you (instead of a malicious attacker), you must do one of two things:
-** Include a "DSA signature":http://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
-** Deliver your update and your appcast through SSL.
-* Signing your updates is easy. Start by making yourself a pair of DSA keys; Sparkle includes a tool to help:
-** (from the Sparkle distribution root):<br />
+** (targeting 10.6 and later): Sign your updates via Apple's Developer ID program or your own certificate. Sparkle will ensure the new version's author matches the old version's.
+** If you can't code sign your app, you can include a "DSA signature":http://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
+*** First, make yourself a pair of DSA keys; Sparkle includes a tool to help:
+*** (from the Sparkle distribution root):<br />
 <code>ruby generate_keys.rb</code>
-** You can use the keys this tool generates to sign your updates.
-** Back up your private key (dsa_priv.pem) and <strong>keep it safe.</strong> You don't want anyone else getting it, and if you lose it, you won't be able to issue any new updates.
-** Add your public key (dsa_pub.pem) to the Resources folder of your Xcode project.
-** Add a <code>SUPublicDSAKeyFile</code> key to your Info.plist; set its value to your public key's filename—unless you renamed it, this will be dsa_pub.pem.
+*** You can use the keys this tool generates to sign your updates.
+*** Back up your private key (dsa_priv.pem) and <strong>keep it safe.</strong> You don't want anyone else getting it, and if you lose it, you won't be able to issue any new updates.
+*** Add your public key (dsa_pub.pem) to the Resources folder of your Xcode project.
+*** Add a <code>SUPublicDSAKeyFile</code> key to your Info.plist; set its value to your public key's filename—unless you renamed it, this will be dsa_pub.pem.
 
 h3. 4. Publish your appcast
 
