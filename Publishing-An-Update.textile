@@ -1,7 +1,7 @@
 So you're ready to release a new version of your app. How do you go about doing that?
 
 * <strong>Archive your app.</strong> Either:
-** Put a copy of your .app (with the same name as the version it's replacing) in a .zip, .dmg, .tar.gz, or .tar.bz2.
+** Put a copy of your .app (with the same name as the version it's replacing) in a .zip, .tar.gz, or .tar.bz2. If you distribute your .app in a .dmg, zip up the .dmg.
 ** Create an Installer .pkg with the same name as your app and put that .pkg in one of the archive formats above.
 
 * <strong>Secure your update</strong>.
