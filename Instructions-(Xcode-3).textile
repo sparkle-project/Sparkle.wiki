@@ -2,8 +2,6 @@ h2. Basic Setup
 
 Follow these simple steps, and you'll have your app auto-updating in no time.
 
-(Other languages: "Simplified Chinese":http://ibuick.com/index.php/archives/add-automatic-update-support-over-cocoa-app-via-sparkle-framework)
-
 h3. 1. Linking the Sparkle Framework
 
 * Drag Sparkle.framework into the Linked Frameworks folder of your Xcode project.
