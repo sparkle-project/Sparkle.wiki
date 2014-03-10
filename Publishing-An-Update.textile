@@ -94,7 +94,7 @@ Use the <code>xml:lang</code> attribute with the appropriate two-letter country 
 
 h3. Xcode integration
 
-"Here’s a description":http://www.entropy.ch/blog/Developer/2008/09/22/Sparkle-Appcast-Automation-in-Xcode.html of how to automate the archiving and signing process with a script build phase in Xcode.
+"Here’s a description":http://www.entropy.ch/blog/Developer/2008/09/22/Sparkle-Appcast-Automation-in-Xcode.html of how to automate the archiving and signing process with a script build phase in Xcode. [This link is broken]
 
 h3. Alternate download locations for other operating systems
 
