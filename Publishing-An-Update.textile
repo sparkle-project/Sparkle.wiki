@@ -33,7 +33,7 @@ So you're ready to release a new version of your app. How do you go about doing 
 
 h3. Delta updates
 
-If your app is large, or if you're updating primarily only a small part of it, you may find ""delta updates":https://github.com/andymatuschak/Sparkle/wiki/Delta-Updates" useful: they allow your users to only download the bits that have changed.
+If your app is large, or if you're updating primarily only a small part of it, you may find ""delta updates":https://github.com/pornel/Sparkle/wiki/Delta-Updates" useful: they allow your users to only download the bits that have changed.
 
 h3. Internal build numbers
 
