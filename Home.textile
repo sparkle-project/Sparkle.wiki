@@ -2,8 +2,6 @@ h2. Basic Setup
 
 Follow these simple steps, and you'll have your app auto-updating asap.
 
-These steps apply to Xcode 4. If you're still on Xcode 3, read [[Instructions (Xcode 3)]].
-
 h3. 1. Add the Sparkle framework to your project
 
 * First, we'll link the Sparkle framework to your target:
