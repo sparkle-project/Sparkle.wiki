@@ -8,7 +8,6 @@ h3. 1. Add the Sparkle framework to your project
 ** Drag Sparkle.framework into the Frameworks folder of your Xcode project.
 ** Be sure to check the "copy items into the destination group's folder" box in the sheet that appears.
 ** Make sure the box is checked for your app's target in the sheet's Add to targets list.
-** If your app is garbage collected, use the Sparkle.framework in the "With Garbage Collection" folder of Sparkle's distribution.
 * Now we'll make sure the framework is copied into your app bundle:
 ** Click on your project in the Project Navigator.
 ** Click your target in the project editor.
@@ -33,7 +32,7 @@ h3. 3. Segue for security concerns
 
 * Since Sparkle is downloading executable code to your users' systems, you must be very careful about security.
 * To let Sparkle be sure an update came from you (instead of a malicious attacker), you must do one of two things:
-** (targeting 10.6 and later): Sign your updates via Apple's Developer ID program or your own certificate. Sparkle will ensure the new version's author matches the old version's. You'll need to build your own Sparkle from Github's master branch for this to work—Sparkle 1.5b6 does not include this feature. And this feature doesn't work with .pkg-based updates: for those, you'll have to use the signatures described below.
+** Sign your updates via Apple's Developer ID program or your own certificate. Sparkle will ensure the new version's author matches the old version's. This is the recommended solution, as you don't need to manage DSA keys this way. This feature doesn't work with .pkg-based updates: for those, you'll have to use the signatures described below.
 ** If you can't code sign your app, you can include a "DSA signature":http://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
 *** First, make yourself a pair of DSA keys; Sparkle includes a tool to help:
 *** (from the Sparkle distribution root):<br />
