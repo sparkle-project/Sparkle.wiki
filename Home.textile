@@ -26,14 +26,14 @@ h3. 2. Set up a Sparkle updater object
 * Choose View -> Utilities -> Identity Inspector.
 * Type <code>SUUpdater</code> in the Class box of the Custom Class section in the inspector.
 * If you'd like, make a "Check for Updates…" menu item in the application menu; set its target to the SUUpdater instance and its action to <code>checkForUpdates:</code>.
-* These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the <code>sharedUpdater</code>, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see "Updating a Bundle":https://github.com/sparkle-project/Sparkle/wiki/bundles for alternative instructions.
+* These instructions only work for .app bundles, because the SUUpdater instance instantiated in the nib will always be the <code>sharedUpdater</code>, which updates the hosting .app bundle. If you want to update a non-app bundle, such as a Preference Pane, see [[Updating a Bundle|Bundles]] for alternative instructions.
 
 h3. 3. Segue for security concerns
 
 * Since Sparkle is downloading executable code to your users' systems, you must be very careful about security.
 * To let Sparkle be sure an update came from you (instead of a malicious attacker), you must do one of two things:
 ** Sign your updates via Apple's Developer ID program or your own certificate. Sparkle will ensure the new version's author matches the old version's. This is the recommended solution, as you don't need to manage DSA keys this way. This feature doesn't work with .pkg-based updates: for those, you'll have to use the signatures described below.
-** If you can't code sign your app, you can include a "DSA signature":http://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
+** If you can't code sign your app, you can include a "DSA signature":https://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
 *** First, make yourself a pair of DSA keys; Sparkle includes a tool to help:
 *** (from the Sparkle distribution root):<br />
 <code>./generate_keys.sh</code>
@@ -47,10 +47,10 @@ h3. 4. Publish your appcast
 * Sparkle uses appcasts to get information about software updates.
 * An appcast is an RSS feed with some extra information for Sparkle's purposes.
 * Make a copy of the sample appcast included in the Sparkle distribution.
-* Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at "Publishing an Update":https://github.com/sparkle-project/Sparkle/wiki/publishing-an-update.
+* Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at [[Publishing an Update]].
 * Upload your appcast to a webserver.
 * Add a <code>SUFeedURL</code> key to your Info.plist; set its value to the URL of your appcast.
-* Remember that your bundle must have a "properly formatted":https://github.com/sparkle-project/Sparkle/wiki/publishing-an-update <code>CFBundleVersion</code> key in your Info.plist.
+* Remember that your bundle must have a [[properly formatted|Publishing An Update]] <code>CFBundleVersion</code> key in your Info.plist.
 
 h3. 5. Test Sparkle out
 
@@ -61,6 +61,6 @@ h3. 5. Test Sparkle out
 h3. Next steps
 
 That's it! You're done! You don't have to do any more. But you might want to:
-* "Adjust Sparkle's settings and behavior":https://github.com/sparkle-project/Sparkle/wiki/customization for your product.
-* "Add update settings":https://github.com/sparkle-project/Sparkle/wiki/make-preferences-ui to your preferences panel.
-* Learn about "gathering anonymous statistics about your users' systems.":https://github.com/sparkle-project/Sparkle/wiki/system-profiling
+* [[Adjust Sparkle's settings and behavior|Customization]] for your product.
+* [[Add update settings|Make Preferences UI]] to your preferences panel.
+* Learn about [[gathering anonymous statistics about your users' systems|System Profiling]].

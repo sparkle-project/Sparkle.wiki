@@ -22,6 +22,6 @@ h3. Making use of system profiling information
 
 First, you've got to tell Sparkle you want this data to be sent. You can do this by adding a <code>SUEnableSystemProfiling</code> key to your app's Info.plist and setting its value to YES.
 
-Next, you've got to put something up server-side to collate and display the submitted information in a useful way. Tom Harrington has written a PHP-based backend; you can "download it here":http://sparkle.andymatuschak.org/files/php_sparkle_stats_server.zip. Backends based on other server-side languages would be very welcome, though!
+Next, you've got to put something up server-side to collate and display the submitted information in a useful way. Tom Harrington has written a PHP-based backend; you can "download it here":http://sparkle-project.org/files/php_sparkle_stats_server.zip. Backends based on other server-side languages would be very welcome, though!
 
 Finally, set the SUFeedURL to your server-side script (eg. profileInfo.php) instead of the appcast. The script in turn should be set to link to the appcast.
