@@ -45,7 +45,7 @@ Set the sparkle:version attribute on your enclosure to the internal version (ie:
 
 h3. Minimum system version requirements
 
-If an update to your application raises the required version of Mac OS X, you can only offer that update to qualified users.
+If an update to your application raises the required version of OS X, you can only offer that update to qualified users.
 
 Add a sparkle:minimumSystemVersion child to the &lt;item&gt; in question specifying the required system version, such as "10.5.5":
 
@@ -64,7 +64,7 @@ Use two items for your separate downloads, the first using this extra entry insi
 
 Make this item provide the Intel-only download, while the second item provides a PPC-only or Universal download.
 
-Sparkle will thus ignore the first item if the OS version is below 10.6. Since OSX for PPC is only available up to 10.5.x, this ensures that any computer running a PPC architecture will only see the second item, making sure that users on PPC Macs will not get the Intel-only version.
+Sparkle will thus ignore the first item if the OS version is below 10.6. Since OS X for PPC is only available up to 10.5.x, this ensures that any computer running a PPC architecture will only see the second item, making sure that users on PPC Macs will not get the Intel-only version.
 
 The only drawback is that Intel Macs running 10.4 or 10.5 will also be offered the second item. It's up to you if those users would then get a PPC-only version (which would run more slowly in the PPC emulator), or a universal app (which is unnecessarily large for PPC users).
 
@@ -100,6 +100,6 @@ h3. Alternate download locations for other operating systems
 
 While Sparkle is originally designed for OS X only, it should be possible to allow it to be used on other platforms, e.g. Windows and Linux, just as well, provided someone writes a framework for it.
 
-To keep the appcast file compatible with the standard Sparkle implementation, a new tag has to be used for x-platform support. It is suggested to use the following to specify downloads for non-OSX systems:
+To keep the appcast file compatible with the standard Sparkle implementation, a new tag has to be used for x-platform support. It is suggested to use the following to specify downloads for non OS X systems:
  <pre><code><sparkle:enclosure sparkle:os="os_name" ...></code></pre>
 Replace _os_name_ with either "windows" or "linux", respectively (mind the lower case!). Feel free to add other OS names as needed.
