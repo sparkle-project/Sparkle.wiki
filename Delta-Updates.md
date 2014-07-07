@@ -4,7 +4,7 @@ For each new version you release, you can provide a list of `.delta` files in ad
 
 To generate a `.delta`, you use the `BinaryDelta` tool included with Sparkle like this:
 
-	BinaryDelta create path/to/old/MyApp.app path/to/new/MyApp.app output.delta
+    BinaryDelta create path/to/old/MyApp.app path/to/new/MyApp.app output.delta
 
 Presently, you'll have to build Sparkle from source to get the `BinaryDelta` tool. In order to run the tool, you must have Sparkle.framework present in the same directory. You don't need to distribute the tool with your app.
 
