@@ -6,10 +6,10 @@ So you're ready to release a new version of your app. How do you go about doing 
 
 * <strong>Secure your update</strong>.
 ** In order to prevent man-in-the-middle attacks against your users, you must cryptographically sign your updates.
-** You can do that using Apple's code signing tools, with a Developer ID or with your own certificate. If you're already signing your app, and you're targeting 10.6 or later, you're good to go.
+** You can do that using Apple's code signing tools, with a Developer ID. 
 ** If you can't code sign your app, you can make a DSA signature of the archive instead.
-*** Sparkle includes a script to help you sign your update. From the Sparkle distribution root:
-*** <code>./sign_update.sh path_to_your_update.zip path_to_your_dsa_priv.pem</code>
+*** Sparkle includes a script to help you sign your update. From the Sparkle distribution:
+*** <code>./bin/sign_update.sh path_to_your_update.zip path_to_your_dsa_priv.pem</code>
 *** The string outputted is your update's DSA signature; you'll add this as an attribute to your enclosure in the next step. You can remove any newlines in this string.
 
 * <strong>Update your appcast:</strong>
@@ -47,26 +47,12 @@ h3. Minimum system version requirements
 
 If an update to your application raises the required version of OS X, you can only offer that update to qualified users.
 
-Add a sparkle:minimumSystemVersion child to the &lt;item&gt; in question specifying the required system version, such as "10.5.5":
+Add a sparkle:minimumSystemVersion child to the &lt;item&gt; in question specifying the required system version, such as "10.8.4":
 
 <pre><code><item>
     <title>Version 2.0 (2 bugs fixed; 3 new features)</title>
-    <sparkle:minimumSystemVersion>10.5.5</sparkle:minimumSystemVersion>
+    <sparkle:minimumSystemVersion>10.8.4</sparkle:minimumSystemVersion>
 </item></code></pre>
-
-h3. Offering separate Intel and PowerPC downloads
-
-By default, Sparkle does not offer a way to specify that an item is only available for Intel or PPC architectures. But here's a trick that comes close to it:
-
-Use two items for your separate downloads, the first using this extra entry inside &lt;item&gt;:
-
-<pre><code><sparkle:minimumSystemVersion>10.6.0</sparkle:minimumSystemVersion></code></pre>
-
-Make this item provide the Intel-only download, while the second item provides a PPC-only or Universal download.
-
-Sparkle will thus ignore the first item if the OS version is below 10.6. Since OS X for PPC is only available up to 10.5.x, this ensures that any computer running a PPC architecture will only see the second item, making sure that users on PPC Macs will not get the Intel-only version.
-
-The only drawback is that Intel Macs running 10.4 or 10.5 will also be offered the second item. It's up to you if those users would then get a PPC-only version (which would run more slowly in the PPC emulator), or a universal app (which is unnecessarily large for PPC users).
 
 h3. Embedded release notes
 
@@ -91,14 +77,13 @@ You can provide additional release notes for localization purposes. For instance
 
 Use the <code>xml:lang</code> attribute with the appropriate two-letter country code for each localization. You can also use this attribute with the <code><description></code> tag.
 
-
 h3. Xcode integration
 
 "Here’s a description":http://www.entropy.ch/blog/Developer/2008/09/22/Sparkle-Appcast-Automation-in-Xcode.html of how to automate the archiving and signing process with a script build phase in Xcode. [This link is broken]
 
 h3. Alternate download locations for other operating systems
 
-While Sparkle is originally designed for OS X only, it should be possible to allow it to be used on other platforms, e.g. Windows and Linux, just as well, provided someone writes a framework for it.
+Sparkle is available for "Windows":http://winsparkle.org/
 
 To keep the appcast file compatible with the standard Sparkle implementation, a new tag has to be used for x-platform support. It is suggested to use the following to specify downloads for non OS X systems:
  <pre><code><sparkle:enclosure sparkle:os="os_name" ...></code></pre>
