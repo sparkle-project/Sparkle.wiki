@@ -26,3 +26,7 @@ These directions do not work for non-app bundles, as the updater you add to the 
 }
 </code></pre>
 Then just bind the controls to the File's Owner, and start the Model Key Path with updater., e.g. updater.automaticallyChecksForUpdates.
+
+h3. Watch out for preference caching
+
+Mac OS X caches plist files in <code>~/Library/Preferences</code>, so don't edit them directly. If you want to tweak these files for testing (e.g. change last update check date), use "PrefsEditor":http://www.tempel.org/PrefsEditor or the <code>defaults</code> command.
