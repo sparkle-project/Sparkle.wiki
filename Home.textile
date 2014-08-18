@@ -51,7 +51,7 @@ h3. 4. Publish your appcast
 * Make a copy of the sample appcast included in the Sparkle distribution.
 * Read the sample appcast to familiarize yourself with the format, then edit out all the items and add one for the new version of your app by following the instructions at [[Publishing an Update]].
 * Upload your appcast to a webserver.
-* Add a <code>SUFeedURL</code> key to your Info.plist; set its value to the URL of your appcast.
+* Add a <code>SUFeedURL</code> key to your Info.plist; set its value to the URL of your appcast. We strongly encourage you to use HTTPS URLs for the appcast.
 * Remember that your bundle must have a [[properly formatted|Publishing An Update]] <code>CFBundleVersion</code> key in your Info.plist.
 
 h3. 5. Test Sparkle out
