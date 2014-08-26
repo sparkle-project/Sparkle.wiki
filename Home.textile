@@ -38,7 +38,7 @@ h3. 3. Segue for security concerns
 ** If you can't code sign your app, you can include a "DSA signature":https://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
 *** First, make yourself a pair of DSA keys; Sparkle includes a tool to help:
 *** (from the Sparkle distribution root):<br />
-<code>./generate_keys.sh</code>
+<code>./bin/generate_keys.sh</code>
 *** You can use the keys this tool generates to sign your updates.
 *** Back up your private key (dsa_priv.pem) and <strong>keep it safe.</strong> You don't want anyone else getting it, and if you lose it, you won't be able to issue any new updates.
 *** Add your public key (dsa_pub.pem) to the Resources folder of your Xcode project.
