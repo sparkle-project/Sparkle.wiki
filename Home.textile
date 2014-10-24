@@ -16,6 +16,7 @@ h3. 1. Add the Sparkle framework to your project
 ** Click the disclosure triangle next to the new build phase.
 ** Choose Frameworks from the Destination list.
 ** Drag Sparkle.framework from the Project Navigator left sidebar to the list in the new Copy Files phase.
+* In Build Settings tab set "Other Linker Flags" to <code>-Wl,-rpath,@loader_path/../Frameworks</code>, because Xcode sucks.
 
 h3. 2. Set up a Sparkle updater object
 
