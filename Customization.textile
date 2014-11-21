@@ -7,7 +7,7 @@ There are three main routes by which you can bend Sparkle's behavior to your wil
 | <code>SUEnableSystemProfiling</code> | Boolean | Describes whether anonymous system profiling is enabled. See System Profiling for more. |
 | <code>SUShowReleaseNotes</code> | Boolean | Set this flag to hide the release notes display from the update alert. |
 | <code>SUPublicDSAKeyFile</code> | String | The filename of the public DSA key in your app's Resources folder. |
-| <code>SUScheduledCheckInterval</code> | Number | The number of seconds between updates. Default is once a day.<br /><br /><strong>Note:</strong> this has a minimum bound of 1 hour in order to keep you from accidentally DoSing yourself with a dumb update. |
+| <code>SUScheduledCheckInterval</code> | Number | The number of seconds between updates. This must be set otherwise automatic updates will not occur. To set it to daily updates, set the value to 86400 (i.e. 24hrs * 60mins/hr * 60sec/min)<br /><br /><strong>Note:</strong> this has a minimum bound of 1 hour in order to keep you from accidentally DoSing yourself with a dumb update. |
 | <code>SUAllowsAutomaticUpdates</code> | Boolean | Sparkle presents your users with the option to automatically download any available updates. Set this to NO to remove this option. |
 
 <strong>2. Calls to SUUpdater</strong>
