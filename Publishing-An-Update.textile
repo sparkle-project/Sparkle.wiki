@@ -31,6 +31,18 @@ So you're ready to release a new version of your app. How do you go about doing 
 * <strong>Test your update</strong>
 ** And you're done!
 
+h3. Downloading from a web site
+
+If you want to provide a download link, instead of having Sparkle download and install the update itself, you can omit the <code><enclosure></code> tag and add <code><sparkle:version></code> and <code><link></code> tags. For example:
+
+<pre><code><item>
+  <title>Version 1.2.4</title>
+  <sparkle:releaseNotesLink>http://foo.bar/storage/downloads/macosx/release_notes_test.html</sparkle:releaseNotesLink>
+  <pubDate>Mon, 28 Jan 2013 14:30:00 +0500</pubDate>
+  <sparkle:version>1.2.4</sparkle:version>
+  <link>http://foo.bar/download_link.html_or_dmg_whatever</link>
+</item></code></pre>
+
 h3. Delta updates
 
 If your app is large, or if you're updating primarily only a small part of it, you may find "[[delta updates]]" useful: they allow your users to only download the bits that have changed.
@@ -83,7 +95,7 @@ h3. Xcode integration
 
 h3. Alternate download locations for other operating systems
 
-Sparkle is available for "Windows":http://winsparkle.org/
+Sparkle is available for "Windows":http://winsparkle.org.
 
 To keep the appcast file compatible with the standard Sparkle implementation, a new tag has to be used for x-platform support. It is suggested to use the following to specify downloads for non OS X systems:
  <pre><code><sparkle:enclosure sparkle:os="os_name" ...></code></pre>
