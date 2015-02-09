@@ -9,6 +9,7 @@ There are three main routes by which you can bend Sparkle's behavior to your wil
 | <code>SUPublicDSAKeyFile</code> | String | The filename of the public DSA key in your app's Resources folder. |
 | <code>SUScheduledCheckInterval</code> | Number | The number of seconds between updates. This must be set otherwise automatic updates will not occur. To set it to daily updates, set the value to 86400 (i.e. 24hrs * 60mins/hr * 60sec/min).<br /><br /><strong>Note:</strong> this has a minimum bound of 1 hour in order to keep you from accidentally DoSing yourself with a dumb update. |
 | <code>SUAllowsAutomaticUpdates</code> | Boolean | Sparkle presents your users with the option to automatically download any available updates. Set this to NO to remove this option. |
+| <code>SUBundleName</code> | String | Optional alternative bundle display name. If your bundle name already has a version number appended to it, setting this may help smooth out certain messages. For example, "MyApp 3 4.0 is now available" vs "MyApp 4.0" is now available". |
 
 <strong>2. Calls to SUUpdater</strong>
 The <code>SUUpdater</code> object is the main controller for the updating system in your app. There is a singleton instance of this class for each bundle being updated. If you're trying to update the running .app, you can retrieve the appropriate <code>SUUpdater</code> by calling <code>[SUUpdater sharedUpdater]</code>. If you're trying to update some other bundle, you can use <code>[SUUpdater updaterForBundle:(NSBundle *)myBundle]</code>.
