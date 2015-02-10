@@ -28,3 +28,24 @@ Example Path of Sparkle Guide file:
 The installer package is installed using Mac OS X's built-in command line installer, `/usr/sbin/installer`. No installation interface is shown to the user.
 
 A guided installation can be started by applications other than the application being replaced. This is particularly useful where helper applications or agents are used.
+
+## Mixing Apps and Packages
+
+With guided installation it is possible to distribute a single disk image or compressed archive containing both an application and a package.
+
+Imagine the following MyApp bundle of files:
+
+    MyApp-Disk-Image/
+    MyApp-Disk-Image/MyApp.app
+    MyApp-Disk-Image/.MyApp.pkg
+    MyApp-Disk-Image/.sparkle_guide.plist
+
+The disk image, or archive, contains three items:
+
+- an application
+- a package (invisible because of the `.` prefix)
+- a guided install file (invisible because of the `.` prefix)
+
+When a user downloads and expands the disk image, they will see only the application. The package and the guide file are invisible in the Finder.
+
+When Sparkle downloads and examines the disk image, the guided install file will be found and the package will be installed. The application will be ignored.
