@@ -49,3 +49,14 @@ The disk image, or archive, contains three items:
 When a user downloads and expands the disk image, they will see only the application. The package and the guide file are invisible in the Finder.
 
 When Sparkle downloads and examines the disk image, the guided install file will be found and the package will be installed. The application will be ignored.
+
+In this example, the `.sparkle_guide.plist` contains the following:
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+	<plist version="1.0">
+	<dict>
+		<key>package</key>
+		<string>.MyApp.pkg</string>
+	</dict>
+	</plist>
