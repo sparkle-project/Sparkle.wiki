@@ -4,6 +4,8 @@ Follow these simple steps, and you'll have your app auto-updating asap.
 
 h3. 1. Add the Sparkle framework to your project
 
+if you are using cocoapods, then follow these "alternate instructions":https://github.com/sparkle-project/Sparkle/wiki/Cocoapod-install
+
 * First, we'll link the Sparkle framework to your target:
 ** Drag Sparkle.framework into the Frameworks folder of your Xcode project.
 ** Be sure to check the "copy items into the destination group's folder" box in the sheet that appears.
