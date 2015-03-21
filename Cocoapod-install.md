@@ -20,7 +20,6 @@ codesign --verbose --force --sign "$IDENTITY" "$LOCATION/Sparkle.framework/Versi
 
 (you'll need to enter your own iTunes identity)
 
-c)
-That's all.
+* That's all. Build your project to confirm that it builds and signs the framework.
 
 now continue with the [basic setup](https://github.com/sparkle-project/Sparkle/wiki#2-set-up-a-sparkle-updater-object)
