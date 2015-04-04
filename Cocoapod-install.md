@@ -11,11 +11,11 @@ Installing with cocoapods is identical to the [normal install](https://github.co
 add a 'run script' build phase after the 'Copy Pods Resources' phase and enter the following script
 
 ```
-LOCATION="${BUILT_PRODUCTS_DIR}"/"${FRAMEWORKS_FOLDER_PATH}"`
+LOCATION="${BUILT_PRODUCTS_DIR}"/"${FRAMEWORKS_FOLDER_PATH}"
 
-IDENTITY="Developer ID Application: Hobbyist Software"`
+IDENTITY="Developer ID Application: Hobbyist Software"
 
-codesign --verbose --force --sign "$IDENTITY" "$LOCATION/Sparkle.framework/Versions/A"`
+codesign --verbose --force --sign "$IDENTITY" "$LOCATION/Sparkle.framework/Versions/A"
 ```
 
 (you'll need to enter your own iTunes identity)
