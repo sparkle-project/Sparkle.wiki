@@ -13,7 +13,8 @@ add a 'run script' build phase after the 'Copy Pods Resources' phase and enter t
 ```
 LOCATION="${BUILT_PRODUCTS_DIR}"/"${FRAMEWORKS_FOLDER_PATH}"
 
-IDENTITY="Developer ID Application: Hobbyist Software"
+# Usually set by Xcode
+CODE_SIGN_IDENTITY="Developer ID Application: Hobbyist Software"
 
 codesign --verbose --force --sign "$CODE_SIGN_IDENTITY" "$LOCATION/Sparkle.framework/Versions/A"
 ```
