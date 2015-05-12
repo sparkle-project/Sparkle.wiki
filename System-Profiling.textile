@@ -30,3 +30,4 @@ h3. Known Backends
 
 * Tom Harrington's original PHP-based backend: "download it here":http://sparkle-project.org/files/php_sparkle_stats_server.zip
 * Full-featured backend for CakePHP: "on github here":https://github.com/balthisar/JDSparkle
+* Ruby on Rails app for collecting statistics and displaying graphs: [Sparkler](https://github.com/mackuba/sparkler)
