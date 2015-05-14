@@ -10,7 +10,7 @@ To verify that your generated patch applies correctly:
 
     BinaryDelta apply path/to/old/MyApp.app path/to/patched/MyApp.app patch.delta
 
-Version 2 patches created by BinaryDelta are not backwards compatible with Sparkle 1.9 or earlier. Provide `--version=1` when creating patches only if you want old versions to apply them.
+Version 2 patches created by BinaryDelta are not backwards compatible with Sparkle 1.9 or earlier. Pass `--version=1` when creating patches only if you want old versions to apply them.
 
 Presently, you'll have to build Sparkle from source to get the `BinaryDelta` tool. You don't need to distribute the tool with your app.
 
