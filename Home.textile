@@ -36,7 +36,7 @@ h3. 3. Segue for security concerns
 
 * Since Sparkle is downloading executable code to your users' systems, you must be very careful about security.
 * To let Sparkle be sure an update came from you (instead of a malicious attacker), you must do one of two things:
-** If you're updating a regular app (not preference pane or plugin), then sign your updates via Apple's Developer ID program or your own certificate. Sparkle will ensure the new version's author matches the old version's. This is the recommended solution, as you don't need to manage DSA keys this way. This feature doesn't work with .pkg-based updates: for those, you'll have to use the signatures described below.
+** If you're updating a regular app (not preference pane or plugin), then sign your updates via Apple's Developer ID program or your own certificate. Sparkle will ensure the new version's author matches the old version's. This is the recommended solution, as you don't need to manage DSA keys this way. This feature doesn't work with .pkg-based updates or binary-delta updates: for those, you'll have to use the signatures described below.
 *** Note that embedding the Sparkle.framework into the bundle of a Developer ID application requires that you code-sign the framework with your Developer ID keys. Xcode should do this automatically if you let it "Code Sign on Copy" Sparkle's framework.
 *** You can diagnose code signing problems with "RB App Checker app":http://brockerhoff.net/RB/AppCheckerLite/ and by checking logs in the Console.app.
 ** If you can't code sign your app, you can include a "DSA signature":https://en.wikipedia.org/wiki/Digital_signature of the SHA-1 hash of your published update file.
