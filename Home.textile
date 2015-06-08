@@ -69,4 +69,5 @@ h3. Next steps
 That's it! You're done! You don't have to do any more. But you might want to:
 * [[Adjust Sparkle's settings and behavior|Customization]] for your product.
 * [[Add update settings|Make Preferences UI]] to your preferences panel.
+* [[Add delta updates|Delta-Updates]] to your application.
 * Learn about [[gathering anonymous statistics about your users' systems|System Profiling]].
