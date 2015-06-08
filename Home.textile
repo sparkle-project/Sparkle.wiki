@@ -1,6 +1,6 @@
 h2. Basic Setup
 
-Follow these simple steps, and you'll have your app auto-updating asap. Note that Sparkle does not yet support "sandboxed applications":https://github.com/sparkle-project/Sparkle/issues/363
+Follow these simple steps, and you'll have your app auto-updating asap. Note that Sparkle does "not yet support":https://github.com/sparkle-project/Sparkle/issues/363 sandboxed applications.
 
 h3. 1. Add the Sparkle framework to your project
 
