@@ -1,0 +1,1 @@
+[Moved to sparkle-project.org](http://sparkle-project.org/documentation/)
